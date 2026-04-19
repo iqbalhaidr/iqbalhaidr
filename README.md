@@ -1,15 +1,15 @@
 # Hi, I'm Muhammad Iqbal Haidar 👋
 
 ##  About Me
-I am a third-year Informatics Engineering student at Institut Teknologi Bandung, currently interested and learning on IT Infrastructure, IT Operations, Cloud, and Cybersecurity. I approach technical challenges with a structured and analytical mindset, prioritizing system reliability and security in every project. I am eager to contribute my technical skills and disciplined work ethic to a professional team, aiming to deliver impactful results in a real-world operational environment.
+I am a third-year Informatics Engineering student at Institut Teknologi Bandung, currently interested and learning about **Software Engineering, Artificial Intelligence, and Distributed Systems**. I approach technical challenges with a structured mindset, combining my software development skills with a strong foundation in IT infrastructure to build scalable and reliable applications. I am eager to contribute my technical skills and disciplined work ethic to a professional team, aiming to deliver impactful results in a real-world operational environment.
 
 ---
 
-##  Tools
+##  Tech Stack
 
 <p align="left">
 <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=linux,bash,docker,ansible,nginx,git,github,py,c,cpp,go,java,html,css,js,ts,nodejs,nextjs,react,express,php,postgres,sqlite" />
+    <img src="https://skillicons.dev/icons?i=py,ts,js,go,cpp,java,php,kotlin,nodejs,nextjs,react,express,postgres,sqlite,docker,nginx,ansible,linux,bash,git,github" />
 </a>
 </p>
 
