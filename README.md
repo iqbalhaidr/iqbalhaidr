@@ -8,9 +8,27 @@ I am a third-year Informatics Engineering student at Institut Teknologi Bandung,
 ## Stack
 
 <p align="left">
-<a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,ts,js,go,cpp,java,php,kotlin,nodejs,nextjs,react,express,postgres,sqlite,docker,nginx,ansible,linux,bash,git,github" />
-</a>
+  <a href="https://www.python.org"><img src="https://skillicons.dev/icons?i=py" /></a>
+  <a href="https://www.typescriptlang.org"><img src="https://skillicons.dev/icons?i=ts" /></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js" /></a>
+  <a href="https://go.dev"><img src="https://skillicons.dev/icons?i=go" /></a>
+  <a href="https://isocpp.org"><img src="https://skillicons.dev/icons?i=cpp" /></a>
+  <a href="https://www.java.com"><img src="https://skillicons.dev/icons?i=java" /></a>
+  <a href="https://www.php.net"><img src="https://skillicons.dev/icons?i=php" /></a>
+  <a href="https://kotlinlang.org"><img src="https://skillicons.dev/icons?i=kotlin" /></a>
+  <a href="https://nodejs.org"><img src="https://skillicons.dev/icons?i=nodejs" /></a>
+  <a href="https://nextjs.org"><img src="https://skillicons.dev/icons?i=nextjs" /></a>
+  <a href="https://react.dev"><img src="https://skillicons.dev/icons?i=react" /></a>
+  <a href="https://expressjs.com"><img src="https://skillicons.dev/icons?i=express" /></a>
+  <a href="https://www.postgresql.org"><img src="https://skillicons.dev/icons?i=postgres" /></a>
+  <a href="https://www.sqlite.org"><img src="https://skillicons.dev/icons?i=sqlite" /></a>
+  <a href="https://www.docker.com"><img src="https://skillicons.dev/icons?i=docker" /></a>
+  <a href="https://www.nginx.org"><img src="https://skillicons.dev/icons?i=nginx" /></a>
+  <a href="https://www.ansible.com"><img src="https://skillicons.dev/icons?i=ansible" /></a>
+  <a href="https://www.linux.org"><img src="https://skillicons.dev/icons?i=linux" /></a>
+  <a href="https://www.gnu.org/software/bash"><img src="https://skillicons.dev/icons?i=bash" /></a>
+  <a href="https://git-scm.com"><img src="https://skillicons.dev/icons?i=git" /></a>
+  <a href="https://github.com"><img src="https://skillicons.dev/icons?i=github" /></a>
 </p>
 
 ---
