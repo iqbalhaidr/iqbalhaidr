@@ -5,7 +5,7 @@ I am a third-year Informatics Engineering student at Institut Teknologi Bandung,
 
 ---
 
-##  Tech Stack
+## Stack
 
 <p align="left">
 <a href="https://skillicons.dev">
